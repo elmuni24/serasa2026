@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { name: "Beranda", href: "#home" },
   { name: "Tentang", href: "#about" },
   { name: "Menu", href: "/menu" },
+  { name: "Kasir", href: "/kasir" },
   { name: "Hemat!", href: "#chefs" },
   { name: "Hubungi Kami", href: "#contact" },
 ];

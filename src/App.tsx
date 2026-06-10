@@ -12,6 +12,8 @@ import "aos/dist/aos.css";
 
 const Index = lazy(() => import("./pages/Index"));
 const Menu = lazy(() => import("./pages/Menu"));
+const Kasir = lazy(() => import("./pages/Kasir"));
+const AdminKasir = lazy(() => import("./pages/AdminKasir"));
 
 const queryClient = new QueryClient();
 
@@ -44,6 +46,8 @@ const App = () => {
               <Routes>
                 <Route path="/" element={<Index />} />
                 <Route path="/menu" element={<Menu />} />
+                <Route path="/kasir" element={<Kasir />} />
+                <Route path="/admin/kasir" element={<AdminKasir />} />
                 {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
                 <Route path="*" element={<NotFound />} />
               </Routes>
